@@ -1,0 +1,7 @@
+{
+  "r0": [
+    {"start": 0, "end": 10, "type": "PERSON"},
+    {"start": 12, "end": 34, "type": "EMAIL"},
+    {"start": 36, "end": 50, "type": "PHONE"}
+  ]
+}

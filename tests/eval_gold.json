@@ -1,0 +1,78 @@
+{
+  "r0": [
+    {
+      "start": 16,
+      "end": 27,
+      "type": "PERSON"
+    },
+    {
+      "start": 37,
+      "end": 58,
+      "type": "EMAIL"
+    },
+    {
+      "start": 68,
+      "end": 82,
+      "type": "PHONE"
+    }
+  ],
+  "r1": [
+    {
+      "start": 9,
+      "end": 42,
+      "type": "ORG"
+    },
+    {
+      "start": 54,
+      "end": 93,
+      "type": "ADDRESS"
+    }
+  ],
+  "r2": [
+    {
+      "start": 15,
+      "end": 25,
+      "type": "DOB"
+    },
+    {
+      "start": 33,
+      "end": 44,
+      "type": "SSN"
+    },
+    {
+      "start": 53,
+      "end": 72,
+      "type": "CREDIT_CARD"
+    },
+    {
+      "start": 79,
+      "end": 91,
+      "type": "IP_ADDRESS"
+    }
+  ],
+  "r3": [],
+  "r4": [
+    {
+      "start": 10,
+      "end": 19,
+      "type": "PERSON"
+    },
+    {
+      "start": 29,
+      "end": 50,
+      "type": "EMAIL"
+    },
+    {
+      "start": 61,
+      "end": 78,
+      "type": "PHONE"
+    }
+  ],
+  "r5": [
+    {
+      "start": 19,
+      "end": 61,
+      "type": "ADDRESS"
+    }
+  ]
+}

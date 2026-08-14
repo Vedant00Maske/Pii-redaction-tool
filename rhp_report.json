@@ -1,0 +1,3755 @@
+{
+  "redactions": 375,
+  "decisions": [
+    {
+      "record_id": "r5",
+      "type": "ORG",
+      "text": "KSH INTERNATIONAL LIMITED",
+      "start": 0,
+      "end": 25,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r15",
+      "type": "PERSON",
+      "text": "Sarthak Malvadkar",
+      "start": 0,
+      "end": 17,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r16",
+      "type": "EMAIL",
+      "text": "cs.connect@kshinternational.com",
+      "start": 7,
+      "end": 38,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r16",
+      "type": "PHONE",
+      "text": "91 20 45053237",
+      "start": 52,
+      "end": 66,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r18",
+      "type": "PERSON",
+      "text": "KUSHAL SUBBAYYA HEGDE",
+      "start": 15,
+      "end": 36,
+      "source": "context-promoter-list",
+      "score": 0.95,
+      "reason": "promoter list"
+    },
+    {
+      "record_id": "r18",
+      "type": "PERSON",
+      "text": "PUSHPA KUSHAL HEGDE",
+      "start": 38,
+      "end": 57,
+      "source": "context-promoter-list",
+      "score": 0.95,
+      "reason": "promoter list"
+    },
+    {
+      "record_id": "r18",
+      "type": "PERSON",
+      "text": "RAJESH KUSHAL HEGDE",
+      "start": 59,
+      "end": 78,
+      "source": "context-promoter-list",
+      "score": 0.95,
+      "reason": "promoter list"
+    },
+    {
+      "record_id": "r18",
+      "type": "PERSON",
+      "text": "ROHIT KUSHAL HEGDE",
+      "start": 80,
+      "end": 98,
+      "source": "context-promoter-list",
+      "score": 0.95,
+      "reason": "promoter list"
+    },
+    {
+      "record_id": "r18",
+      "type": "PERSON",
+      "text": "RAKHI GIRIJA SHETTY",
+      "start": 100,
+      "end": 119,
+      "source": "context-promoter-list",
+      "score": 0.95,
+      "reason": "promoter list"
+    },
+    {
+      "record_id": "r19",
+      "type": "ORG",
+      "text": "WATERLOO INDUSTRIAL PARK VI PRIVATE LIMITED",
+      "start": 0,
+      "end": 43,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r43",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 0,
+      "end": 21,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r47",
+      "type": "PERSON",
+      "text": "Pushpa Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r51",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r55",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 0,
+      "end": 18,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r76",
+      "type": "ORG",
+      "text": "NuvamaWealth Management Limited",
+      "start": 0,
+      "end": 31,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r77",
+      "type": "PERSON",
+      "text": "Lokesh Shah",
+      "start": 0,
+      "end": 11,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r77",
+      "type": "PERSON",
+      "text": "Soumavo Sarkar",
+      "start": 13,
+      "end": 27,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r78",
+      "type": "EMAIL",
+      "text": "ksh.ipo@nuvama.com",
+      "start": 7,
+      "end": 25,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r79",
+      "type": "PHONE",
+      "text": "+91 22 4009 4400",
+      "start": 11,
+      "end": 27,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r81",
+      "type": "PERSON",
+      "text": "Kishan Rastogi",
+      "start": 0,
+      "end": 14,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r81",
+      "type": "PERSON",
+      "text": "Abhijit Diwan",
+      "start": 16,
+      "end": 29,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r82",
+      "type": "EMAIL",
+      "text": "ksh@icicisecurities.com",
+      "start": 7,
+      "end": 30,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r83",
+      "type": "PHONE",
+      "text": "+91 22 6807 7100",
+      "start": 11,
+      "end": 27,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r85",
+      "type": "PERSON",
+      "text": "OF THE REGISTRAR",
+      "start": 5,
+      "end": 21,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r88",
+      "type": "ORG",
+      "text": "MUFG Intime India Private Limited",
+      "start": 0,
+      "end": 33,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r89",
+      "type": "ORG",
+      "text": "Formerly Link Intime India Private Limited",
+      "start": 1,
+      "end": 43,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r90",
+      "type": "PERSON",
+      "text": "Shanti Gopalkrishnan",
+      "start": 0,
+      "end": 20,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r92",
+      "type": "EMAIL",
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "start": 8,
+      "end": 45,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r108",
+      "type": "ORG",
+      "text": "KSH INTERNATIONAL LIMITED",
+      "start": 0,
+      "end": 25,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r109",
+      "type": "ORG",
+      "text": "Bhandary Metal Extrusion Private Limited",
+      "start": 44,
+      "end": 84,
+      "source": "context-org-suffix",
+      "score": 0.9700000000000001,
+      "reason": "legal organization suffix + context"
+    },
+    {
+      "record_id": "r109",
+      "type": "ORG",
+      "text": "Bhandary Metal Extrusion Private Limited",
+      "start": 316,
+      "end": 356,
+      "source": "context-org-suffix",
+      "score": 0.9700000000000001,
+      "reason": "legal organization suffix + context"
+    },
+    {
+      "record_id": "r109",
+      "type": "ORG",
+      "text": "KSH International Private Limited",
+      "start": 362,
+      "end": 395,
+      "source": "context-org-suffix",
+      "score": 0.9700000000000001,
+      "reason": "legal organization suffix + context"
+    },
+    {
+      "record_id": "r109",
+      "type": "PERSON",
+      "text": "of the Registrar",
+      "start": 1019,
+      "end": 1035,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r109",
+      "type": "ORG",
+      "text": "KSH International Limited",
+      "start": 1529,
+      "end": 1554,
+      "source": "context-org-suffix",
+      "score": 0.9700000000000001,
+      "reason": "legal organization suffix + context"
+    },
+    {
+      "record_id": "r111",
+      "type": "ADDRESS",
+      "text": " 11/3, 11/4 and 11/5, Village Birdewadi, Chakan Taluka - Khed, Pune \u2013 410 501, Maharashtra, India;",
+      "start": 18,
+      "end": 116,
+      "source": "address-block",
+      "score": 0.98,
+      "reason": "address block projection"
+    },
+    {
+      "record_id": "r112",
+      "type": "ADDRESS",
+      "text": " 201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner, Pune \u2013 411 045, Maharashtra, India;",
+      "start": 17,
+      "end": 118,
+      "source": "address-block",
+      "score": 0.98,
+      "reason": "address block projection"
+    },
+    {
+      "record_id": "r113",
+      "type": "PERSON",
+      "text": "Sarthak Malvadkar",
+      "start": 16,
+      "end": 33,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r113",
+      "type": "PHONE",
+      "text": "91 20 4505 3237",
+      "start": 90,
+      "end": 105,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r114",
+      "type": "EMAIL",
+      "text": "cs.connect@kshinternational.com",
+      "start": 8,
+      "end": 39,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r115",
+      "type": "PERSON",
+      "text": "KUSHAL SUBBAYYA HEGDE",
+      "start": 15,
+      "end": 36,
+      "source": "context-promoter-list",
+      "score": 0.95,
+      "reason": "promoter list"
+    },
+    {
+      "record_id": "r115",
+      "type": "PERSON",
+      "text": "PUSHPA KUSHAL HEGDE",
+      "start": 38,
+      "end": 57,
+      "source": "context-promoter-list",
+      "score": 0.95,
+      "reason": "promoter list"
+    },
+    {
+      "record_id": "r115",
+      "type": "PERSON",
+      "text": "RAJESH KUSHAL HEGDE",
+      "start": 59,
+      "end": 78,
+      "source": "context-promoter-list",
+      "score": 0.95,
+      "reason": "promoter list"
+    },
+    {
+      "record_id": "r115",
+      "type": "PERSON",
+      "text": "ROHIT KUSHAL HEGDE",
+      "start": 80,
+      "end": 98,
+      "source": "context-promoter-list",
+      "score": 0.95,
+      "reason": "promoter list"
+    },
+    {
+      "record_id": "r115",
+      "type": "PERSON",
+      "text": "RAKHI GIRIJA SHETTY",
+      "start": 100,
+      "end": 119,
+      "source": "context-promoter-list",
+      "score": 0.95,
+      "reason": "promoter list"
+    },
+    {
+      "record_id": "r116",
+      "type": "ORG",
+      "text": "WATERLOO INDUSTRIAL PARK VI PRIVATE LIMITED",
+      "start": 109,
+      "end": 152,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r117",
+      "type": "ORG",
+      "text": "KSH INTERNATIONAL LIMITED",
+      "start": 97,
+      "end": 122,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r117",
+      "type": "PERSON",
+      "text": "KUSHAL SUBBAYYA HEGDE",
+      "start": 635,
+      "end": 656,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r117",
+      "type": "PERSON",
+      "text": "PUSHPA KUSHAL HEGDE",
+      "start": 746,
+      "end": 765,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r117",
+      "type": "PERSON",
+      "text": "RAJESH KUSHAL HEGDE",
+      "start": 853,
+      "end": 872,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r117",
+      "type": "PERSON",
+      "text": "ROHIT KUSHAL HEGDE",
+      "start": 963,
+      "end": 981,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r124",
+      "type": "PERSON",
+      "text": "UPI ID",
+      "start": 78,
+      "end": 84,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r137",
+      "type": "ORG",
+      "text": "Nuvama Wealth Management Limited",
+      "start": 0,
+      "end": 32,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r139",
+      "type": "PHONE",
+      "text": "+91 22 40094400",
+      "start": 5,
+      "end": 20,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r140",
+      "type": "EMAIL",
+      "text": "ksh.ipo@nuvama.com",
+      "start": 8,
+      "end": 26,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r142",
+      "type": "EMAIL",
+      "text": "customerservice.mb@nuvama.com",
+      "start": 26,
+      "end": 55,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r143",
+      "type": "PERSON",
+      "text": "Lokesh Shah",
+      "start": 16,
+      "end": 27,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r143",
+      "type": "PERSON",
+      "text": "Soumavo Sarkar",
+      "start": 29,
+      "end": 43,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r145",
+      "type": "ORG",
+      "text": "ICICI Securities Limited",
+      "start": 0,
+      "end": 24,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r147",
+      "type": "PHONE",
+      "text": "+91 22 6807 7100",
+      "start": 5,
+      "end": 21,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r148",
+      "type": "EMAIL",
+      "text": "ksh@icicisecurities.com",
+      "start": 8,
+      "end": 31,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r150",
+      "type": "EMAIL",
+      "text": "customercare@icicisecurities.com",
+      "start": 26,
+      "end": 58,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r151",
+      "type": "PERSON",
+      "text": "Kishan Rastogi",
+      "start": 16,
+      "end": 30,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r151",
+      "type": "PERSON",
+      "text": "Abhijit Diwan",
+      "start": 31,
+      "end": 44,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r153",
+      "type": "ORG",
+      "text": "MUFG Intime India Private Limited",
+      "start": 0,
+      "end": 33,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r154",
+      "type": "ORG",
+      "text": "Formerly Link Intime India Private Limited",
+      "start": 1,
+      "end": 43,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r157",
+      "type": "EMAIL",
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "start": 8,
+      "end": 45,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r159",
+      "type": "EMAIL",
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "start": 27,
+      "end": 64,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r160",
+      "type": "PERSON",
+      "text": "Shanti Gopalkrishnan",
+      "start": 16,
+      "end": 36,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r186",
+      "type": "ORG",
+      "text": "KSH International Limited",
+      "start": 129,
+      "end": 154,
+      "source": "context-org-suffix",
+      "score": 0.9700000000000001,
+      "reason": "legal organization suffix + context"
+    },
+    {
+      "record_id": "r193",
+      "type": "ORG",
+      "text": "KSH International Limited",
+      "start": 0,
+      "end": 25,
+      "source": "context-org-suffix",
+      "score": 0.9700000000000001,
+      "reason": "legal organization suffix + context"
+    },
+    {
+      "record_id": "r211",
+      "type": "ORG",
+      "text": "Advisory Private Limited",
+      "start": 148,
+      "end": 172,
+      "source": "context-org-suffix",
+      "score": 0.9700000000000001,
+      "reason": "legal organization suffix + context"
+    },
+    {
+      "record_id": "r211",
+      "type": "ORG",
+      "text": "Advisory Private Limited",
+      "start": 325,
+      "end": 349,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r214",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 58,
+      "end": 79,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r220",
+      "type": "PERSON",
+      "text": "Sarthak Malvadkar",
+      "start": 67,
+      "end": 84,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r226",
+      "type": "ORG",
+      "text": "Waterloo Industrial Park VI Private Limited",
+      "start": 0,
+      "end": 43,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r242",
+      "type": "ORG",
+      "text": "Waterloo Motors Private Limited",
+      "start": 18,
+      "end": 49,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r242",
+      "type": "ORG",
+      "text": "KSH Project Management Services Private Limited",
+      "start": 51,
+      "end": 98,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r242",
+      "type": "ORG",
+      "text": "KSH Infra Park VI Private Limited",
+      "start": 134,
+      "end": 167,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r242",
+      "type": "ORG",
+      "text": "KSH Distriparks Private Limited",
+      "start": 169,
+      "end": 200,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r242",
+      "type": "ORG",
+      "text": "KSH Integrated Logistics Private Limited",
+      "start": 202,
+      "end": 242,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r242",
+      "type": "ORG",
+      "text": "Electricals Private Limited",
+      "start": 262,
+      "end": 289,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r242",
+      "type": "ORG",
+      "text": "Waterloo Industrial Park II Private Limited",
+      "start": 335,
+      "end": 378,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r242",
+      "type": "ORG",
+      "text": "Waterloo Industrial Park III Private Limited",
+      "start": 380,
+      "end": 424,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r242",
+      "type": "ORG",
+      "text": "Waterloo Industrial Park IV Private Limited",
+      "start": 426,
+      "end": 469,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r242",
+      "type": "ORG",
+      "text": "Waterloo Industrial Park VI Private Limited",
+      "start": 515,
+      "end": 558,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r242",
+      "type": "ORG",
+      "text": "Waterloo Industrial Park VIII Private Limited",
+      "start": 560,
+      "end": 605,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r242",
+      "type": "ORG",
+      "text": "Waterloo Industrial Park IX Private Limited",
+      "start": 607,
+      "end": 650,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r243",
+      "type": "ORG",
+      "text": "KSH Infra Park IV Private Limited",
+      "start": 13,
+      "end": 46,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r249",
+      "type": "ORG",
+      "text": "Advisory Private Limited",
+      "start": 53,
+      "end": 77,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r253",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 50,
+      "end": 68,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r257",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 45,
+      "end": 64,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r270",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 0,
+      "end": 21,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r270",
+      "type": "PERSON",
+      "text": "Pushpa Kushal Hegde",
+      "start": 23,
+      "end": 42,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r274",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 0,
+      "end": 21,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r274",
+      "type": "PERSON",
+      "text": "Pushpa Kushal Hegde",
+      "start": 23,
+      "end": 42,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r274",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 44,
+      "end": 63,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r274",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 65,
+      "end": 83,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r274",
+      "type": "PERSON",
+      "text": "Rakhi Girija Shetty",
+      "start": 88,
+      "end": 107,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r275",
+      "type": "ORG",
+      "text": "Waterloo Industrial Park VI Private Limited",
+      "start": 68,
+      "end": 111,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r277",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 0,
+      "end": 21,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r277",
+      "type": "PERSON",
+      "text": "Pushpa Kushal Hegde",
+      "start": 23,
+      "end": 42,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r277",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 44,
+      "end": 63,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r277",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 68,
+      "end": 86,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r281",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r283",
+      "type": "PERSON",
+      "text": "Rakhi Girija Shetty",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r296",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 0,
+      "end": 18,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r317",
+      "type": "PERSON",
+      "text": "Rakhi Girija Shetty",
+      "start": 46,
+      "end": 65,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r364",
+      "type": "ORG",
+      "text": "Escrow Collection Bank",
+      "start": 18,
+      "end": 40,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r364",
+      "type": "ORG",
+      "text": "Public Offer Account Bank",
+      "start": 63,
+      "end": 88,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r400",
+      "type": "ORG",
+      "text": "Nuvama Wealth Management Limited",
+      "start": 52,
+      "end": 84,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r400",
+      "type": "ORG",
+      "text": "ICICI Securities Limited",
+      "start": 89,
+      "end": 113,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r411",
+      "type": "PERSON",
+      "text": "Client ID",
+      "start": 0,
+      "end": 9,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r421",
+      "type": "PERSON",
+      "text": "UPI ID",
+      "start": 149,
+      "end": 155,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r451",
+      "type": "ORG",
+      "text": "Escrow Collection Bank",
+      "start": 25,
+      "end": 47,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r452",
+      "type": "ORG",
+      "text": "Escrow Collection Bank",
+      "start": 0,
+      "end": 22,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r453",
+      "type": "ORG",
+      "text": "HDFC Bank Limited",
+      "start": 182,
+      "end": 199,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r473",
+      "type": "ORG",
+      "text": "ICICI Securities Limited",
+      "start": 0,
+      "end": 24,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r477",
+      "type": "ORG",
+      "text": "CARE Ratings Limited",
+      "start": 84,
+      "end": 104,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r500",
+      "type": "ORG",
+      "text": "Nuvama Wealth Management Limited",
+      "start": 0,
+      "end": 32,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r507",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 218,
+      "end": 239,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r507",
+      "type": "PERSON",
+      "text": "Pushpa Kushal Hegde",
+      "start": 329,
+      "end": 348,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r507",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 436,
+      "end": 455,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r507",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 546,
+      "end": 564,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r529",
+      "type": "ORG",
+      "text": "Public Offer Account Bank",
+      "start": 0,
+      "end": 25,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r530",
+      "type": "ORG",
+      "text": "ICICI Bank Limited",
+      "start": 173,
+      "end": 191,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r532",
+      "type": "ORG",
+      "text": "Public Offer Account Bank",
+      "start": 29,
+      "end": 54,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r547",
+      "type": "ORG",
+      "text": "HDFC Bank Limited",
+      "start": 153,
+      "end": 170,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r554",
+      "type": "PERSON",
+      "text": "of the Registrar",
+      "start": 171,
+      "end": 187,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r556",
+      "type": "ORG",
+      "text": "MUFG Intime India Private Limited",
+      "start": 0,
+      "end": 33,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r556",
+      "type": "ORG",
+      "text": "Formerly Link Intime India Private Limited",
+      "start": 35,
+      "end": 77,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r572",
+      "type": "ORG",
+      "text": "MUFG Intime India Private Limited",
+      "start": 81,
+      "end": 114,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r572",
+      "type": "ORG",
+      "text": "Formerly Link Intime India Private Limited",
+      "start": 116,
+      "end": 158,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r580",
+      "type": "ORG",
+      "text": "HDFC Bank Limited",
+      "start": 149,
+      "end": 166,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r580",
+      "type": "ORG",
+      "text": "ICICI Bank Limited",
+      "start": 171,
+      "end": 189,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r590",
+      "type": "ORG",
+      "text": "Nuvama Wealth Management Limited",
+      "start": 8,
+      "end": 40,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r590",
+      "type": "ORG",
+      "text": "ICICI Securities Limited",
+      "start": 45,
+      "end": 69,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r605",
+      "type": "PERSON",
+      "text": "UPI ID",
+      "start": 184,
+      "end": 190,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r610",
+      "type": "PERSON",
+      "text": "UPI ID",
+      "start": 0,
+      "end": 6,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r740",
+      "type": "ORG",
+      "text": "National Payments Corporation",
+      "start": 0,
+      "end": 29,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r748",
+      "type": "ORG",
+      "text": "National Securities Depository Limited",
+      "start": 0,
+      "end": 38,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r960",
+      "type": "ORG",
+      "text": "Precision Wires India Limited",
+      "start": 0,
+      "end": 29,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r982",
+      "type": "ORG",
+      "text": "Solar Energy Corporation",
+      "start": 0,
+      "end": 24,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r1060",
+      "type": "ORG",
+      "text": "Advisory Private Limited",
+      "start": 277,
+      "end": 301,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r1126",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 0,
+      "end": 21,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1126",
+      "type": "PERSON",
+      "text": "Pushpa Kushal Hegde",
+      "start": 23,
+      "end": 42,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1126",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 44,
+      "end": 63,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1126",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 65,
+      "end": 83,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1126",
+      "type": "PERSON",
+      "text": "Rakhi Girija Shetty",
+      "start": 85,
+      "end": 104,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1126",
+      "type": "ORG",
+      "text": "Waterloo Industrial Park VI Private Limited",
+      "start": 248,
+      "end": 291,
+      "source": "context-org-suffix",
+      "score": 0.9700000000000001,
+      "reason": "legal organization suffix + context"
+    },
+    {
+      "record_id": "r1172",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 0,
+      "end": 21,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1178",
+      "type": "PERSON",
+      "text": "Pushpa Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1184",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1190",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 0,
+      "end": 18,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1196",
+      "type": "PERSON",
+      "text": "Rakhi Girija Shetty",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1330",
+      "type": "PERSON",
+      "text": "Rakhi Girija Shetty",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1409",
+      "type": "ORG",
+      "text": "Malabar India Fund Limited",
+      "start": 0,
+      "end": 26,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r1632",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 31,
+      "end": 52,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1632",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 54,
+      "end": 73,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1632",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 75,
+      "end": 93,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1632",
+      "type": "PERSON",
+      "text": "Rakhi Girija Shetty",
+      "start": 98,
+      "end": 117,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1633",
+      "type": "PERSON",
+      "text": "Sarthak Malvadkar",
+      "start": 69,
+      "end": 86,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r1822",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 0,
+      "end": 21,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1828",
+      "type": "PERSON",
+      "text": "Pushpa Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1831",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1834",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 0,
+      "end": 18,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1837",
+      "type": "PERSON",
+      "text": "Rakhi Girija Shetty",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1886",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 0,
+      "end": 21,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1889",
+      "type": "PERSON",
+      "text": "Pushpa Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1892",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1895",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 0,
+      "end": 18,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1898",
+      "type": "PERSON",
+      "text": "Rakhi Girija Shetty",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1930",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 0,
+      "end": 21,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1935",
+      "type": "PERSON",
+      "text": "Pushpa Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1940",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1945",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 0,
+      "end": 18,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1950",
+      "type": "PERSON",
+      "text": "Rakhi Girija Shetty",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r1955",
+      "type": "PERSON",
+      "text": "Rakhi Girija Shetty",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r2021",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 0,
+      "end": 21,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r2025",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 0,
+      "end": 21,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r2029",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 0,
+      "end": 21,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r2033",
+      "type": "PERSON",
+      "text": "Pushpa Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r2037",
+      "type": "PERSON",
+      "text": "Pushpa Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r2041",
+      "type": "PERSON",
+      "text": "Pushpa Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r2059",
+      "type": "ORG",
+      "text": "Advisory Private Limited",
+      "start": 273,
+      "end": 297,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r2216",
+      "type": "PERSON",
+      "text": "Bharat Bijlee Limited",
+      "start": 61,
+      "end": 82,
+      "source": "context-label",
+      "score": 0.96,
+      "reason": "explicit person field"
+    },
+    {
+      "record_id": "r2216",
+      "type": "ORG",
+      "text": "Industrial Solutions Limited",
+      "start": 97,
+      "end": 125,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r2216",
+      "type": "ORG",
+      "text": "Georgia Transformer Corporation",
+      "start": 170,
+      "end": 201,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r2216",
+      "type": "ORG",
+      "text": "Nidec Industrial Automation India Private Limited",
+      "start": 203,
+      "end": 252,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r2216",
+      "type": "ORG",
+      "text": "Virginia Transformer Corporation",
+      "start": 301,
+      "end": 333,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r2350",
+      "type": "ORG",
+      "text": "Elantas Beck India Limited",
+      "start": 75,
+      "end": 101,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r2350",
+      "type": "ORG",
+      "text": "Hindalco Industries Limited",
+      "start": 103,
+      "end": 130,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r2350",
+      "type": "ORG",
+      "text": "Savli Copper Products Private Limited",
+      "start": 152,
+      "end": 189,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r2735",
+      "type": "ORG",
+      "text": "KSH International Private Limited",
+      "start": 280,
+      "end": 313,
+      "source": "context-org-suffix",
+      "score": 0.9700000000000001,
+      "reason": "legal organization suffix + context"
+    },
+    {
+      "record_id": "r2746",
+      "type": "ORG",
+      "text": "Bhandary Metal Extrusion Private Limited",
+      "start": 103,
+      "end": 143,
+      "source": "context-org-suffix",
+      "score": 0.9700000000000001,
+      "reason": "legal organization suffix + context"
+    },
+    {
+      "record_id": "r2746",
+      "type": "ORG",
+      "text": "KSH International Private Limited",
+      "start": 149,
+      "end": 182,
+      "source": "context-org-suffix",
+      "score": 0.9700000000000001,
+      "reason": "legal organization suffix + context"
+    },
+    {
+      "record_id": "r2747",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 87,
+      "end": 106,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r2748",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 99,
+      "end": 117,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r2749",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 95,
+      "end": 113,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r2789",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 34,
+      "end": 53,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r2794",
+      "type": "ORG",
+      "text": "Investment Private Limited",
+      "start": 75,
+      "end": 101,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r2804",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 34,
+      "end": 53,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r2804",
+      "type": "ORG",
+      "text": "Investment Private Limited",
+      "start": 82,
+      "end": 108,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r2836",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 153,
+      "end": 174,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r2840",
+      "type": "ORG",
+      "text": "Advisory Private Limited",
+      "start": 173,
+      "end": 197,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r2952",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 31,
+      "end": 52,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r2952",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 54,
+      "end": 73,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r2952",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 75,
+      "end": 93,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r2952",
+      "type": "PERSON",
+      "text": "Rakhi Girija Shetty",
+      "start": 98,
+      "end": 117,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r2953",
+      "type": "PERSON",
+      "text": "Sarthak Malvadkar",
+      "start": 69,
+      "end": 86,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r3362",
+      "type": "ORG",
+      "text": "Care Ratings Limited",
+      "start": 119,
+      "end": 139,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3370",
+      "type": "ORG",
+      "text": "Long Term Bank",
+      "start": 0,
+      "end": 14,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3373",
+      "type": "ORG",
+      "text": "Short Term Bank",
+      "start": 12,
+      "end": 27,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3376",
+      "type": "ORG",
+      "text": "Short Term Bank",
+      "start": 0,
+      "end": 15,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3380",
+      "type": "ORG",
+      "text": "Long Term Bank",
+      "start": 0,
+      "end": 14,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3383",
+      "type": "ORG",
+      "text": "Short Term Bank",
+      "start": 12,
+      "end": 27,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3386",
+      "type": "ORG",
+      "text": "Short Term Bank",
+      "start": 0,
+      "end": 15,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3389",
+      "type": "ORG",
+      "text": "Short Term Bank",
+      "start": 0,
+      "end": 15,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3393",
+      "type": "ORG",
+      "text": "Long Term Bank",
+      "start": 0,
+      "end": 14,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3396",
+      "type": "ORG",
+      "text": "Short Term Bank",
+      "start": 12,
+      "end": 27,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3399",
+      "type": "ORG",
+      "text": "Short Term Bank",
+      "start": 12,
+      "end": 27,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3402",
+      "type": "ORG",
+      "text": "Short Term Bank",
+      "start": 0,
+      "end": 15,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3431",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 39,
+      "end": 60,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r3431",
+      "type": "PERSON",
+      "text": "Pushpa Kushal Hegde",
+      "start": 62,
+      "end": 81,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r3431",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 83,
+      "end": 102,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r3431",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 104,
+      "end": 122,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r3431",
+      "type": "PERSON",
+      "text": "Rakhi Girija Shetty",
+      "start": 127,
+      "end": 146,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r3492",
+      "type": "ORG",
+      "text": "Waterloo Motors Private Limited",
+      "start": 70,
+      "end": 101,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3492",
+      "type": "ORG",
+      "text": "KSH Project Management Services Private Limited",
+      "start": 108,
+      "end": 155,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3492",
+      "type": "ORG",
+      "text": "KSH Infra Park VI Private Limited",
+      "start": 202,
+      "end": 235,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3492",
+      "type": "ORG",
+      "text": "KSH Distriparks Private Limited",
+      "start": 241,
+      "end": 272,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3492",
+      "type": "ORG",
+      "text": "KSH Integrated Logistics Private Limited",
+      "start": 279,
+      "end": 319,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3492",
+      "type": "ORG",
+      "text": "Electricals Private Limited",
+      "start": 345,
+      "end": 372,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3492",
+      "type": "ORG",
+      "text": "Waterloo Industrial Park II Private Limited",
+      "start": 430,
+      "end": 473,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3492",
+      "type": "ORG",
+      "text": "Waterloo Industrial Park III Private Limited",
+      "start": 479,
+      "end": 523,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3492",
+      "type": "ORG",
+      "text": "Waterloo Industrial Park IV Private Limited",
+      "start": 530,
+      "end": 573,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3492",
+      "type": "ORG",
+      "text": "Waterloo Industrial Park VI Private Limited",
+      "start": 632,
+      "end": 675,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3492",
+      "type": "ORG",
+      "text": "Waterloo Industrial Park VIII Private Limited",
+      "start": 683,
+      "end": 728,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3492",
+      "type": "ORG",
+      "text": "Waterloo Industrial Park IX Private Limited",
+      "start": 735,
+      "end": 778,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3492",
+      "type": "ORG",
+      "text": "KSH Infra Park IV Private Limited",
+      "start": 899,
+      "end": 932,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3548",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 47,
+      "end": 68,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r3599",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 0,
+      "end": 21,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r3604",
+      "type": "PERSON",
+      "text": "Pushpa Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r3609",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r3614",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 0,
+      "end": 18,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r3627",
+      "type": "ORG",
+      "text": "Company KSH International Limited",
+      "start": 25,
+      "end": 58,
+      "source": "context-org-suffix",
+      "score": 0.9700000000000001,
+      "reason": "legal organization suffix + context"
+    },
+    {
+      "record_id": "r3632",
+      "type": "ORG",
+      "text": "Company KSH International Limited",
+      "start": 24,
+      "end": 57,
+      "source": "context-org-suffix",
+      "score": 0.9700000000000001,
+      "reason": "legal organization suffix + context"
+    },
+    {
+      "record_id": "r3640",
+      "type": "ADDRESS",
+      "text": "Registrar of Companies, Maharashtra at Pune",
+      "start": 0,
+      "end": 43,
+      "source": "address-block",
+      "score": 0.94,
+      "reason": "address block projection"
+    },
+    {
+      "record_id": "r3641",
+      "type": "ADDRESS",
+      "text": "PCNTDA Green Building Block A 1st and 2nd floor Near Akurdi Railway Station Akurdi, Pune \u2013 411 044 Maharashtra, India",
+      "start": 0,
+      "end": 117,
+      "source": "address-block",
+      "score": 0.94,
+      "reason": "address block projection"
+    },
+    {
+      "record_id": "r3648",
+      "type": "PERSON",
+      "text": "Kushal Subbayya Hegde",
+      "start": 0,
+      "end": 21,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r3652",
+      "type": "PERSON",
+      "text": "Rajesh Kushal Hegde",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r3656",
+      "type": "PERSON",
+      "text": "Rohit Kushal Hegde",
+      "start": 0,
+      "end": 18,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r3660",
+      "type": "PERSON",
+      "text": "Rakhi Girija Shetty",
+      "start": 0,
+      "end": 19,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r3683",
+      "type": "PERSON",
+      "text": "Sarthak Malvadkar",
+      "start": 0,
+      "end": 17,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r3686",
+      "type": "PHONE",
+      "text": "91 20 45053237",
+      "start": 13,
+      "end": 27,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3687",
+      "type": "EMAIL",
+      "text": "Sarthak.malvadkar@kshinterantional.com",
+      "start": 8,
+      "end": 46,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3690",
+      "type": "PERSON",
+      "text": "Bidder\u2019s DP ID",
+      "start": 320,
+      "end": 334,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3690",
+      "type": "PERSON",
+      "text": "Client ID",
+      "start": 336,
+      "end": 345,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3690",
+      "type": "PERSON",
+      "text": "UPI ID",
+      "start": 347,
+      "end": 353,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3690",
+      "type": "PERSON",
+      "text": "UPI ID",
+      "start": 504,
+      "end": 510,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    },
+    {
+      "record_id": "r3691",
+      "type": "PERSON",
+      "text": "Bidders\u2019 DP ID",
+      "start": 208,
+      "end": 222,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3691",
+      "type": "PERSON",
+      "text": "Client ID",
+      "start": 224,
+      "end": 233,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3693",
+      "type": "ORG",
+      "text": "Nuvama Wealth Management Limited",
+      "start": 0,
+      "end": 32,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3696",
+      "type": "PHONE",
+      "text": "+91 22 40094400",
+      "start": 11,
+      "end": 26,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3696",
+      "type": "EMAIL",
+      "text": "ksh.ipo@nuvama.com",
+      "start": 34,
+      "end": 52,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3697",
+      "type": "EMAIL",
+      "text": "customerservice.mb@nuvama.com",
+      "start": 27,
+      "end": 56,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3698",
+      "type": "PERSON",
+      "text": "Lokesh Shah",
+      "start": 16,
+      "end": 27,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3698",
+      "type": "PERSON",
+      "text": "Soumavo Sarkar",
+      "start": 29,
+      "end": 43,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3700",
+      "type": "ORG",
+      "text": "ICICI Securities Limited",
+      "start": 0,
+      "end": 24,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3701",
+      "type": "PHONE",
+      "text": "+91 22 6807 7100",
+      "start": 11,
+      "end": 27,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3701",
+      "type": "EMAIL",
+      "text": "ksh@icicisecurities.com",
+      "start": 35,
+      "end": 58,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3701",
+      "type": "EMAIL",
+      "text": "customercare@icicisecurities.com",
+      "start": 119,
+      "end": 151,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3702",
+      "type": "PERSON",
+      "text": "Kishan Rastogi",
+      "start": 16,
+      "end": 30,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3702",
+      "type": "PERSON",
+      "text": "Abhijit Diwan",
+      "start": 31,
+      "end": 44,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3779",
+      "type": "ORG",
+      "text": "Nuvama Wealth Management Limited",
+      "start": 0,
+      "end": 32,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3783",
+      "type": "PHONE",
+      "text": "91 22 4009 4400",
+      "start": 13,
+      "end": 28,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3784",
+      "type": "EMAIL",
+      "text": "ksh.ipo@nuvama.com",
+      "start": 7,
+      "end": 25,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3784",
+      "type": "EMAIL",
+      "text": "prakash.boricha@nuvama.com",
+      "start": 27,
+      "end": 53,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3784",
+      "type": "EMAIL",
+      "text": "sheetal.parab@nuvama.com",
+      "start": 59,
+      "end": 83,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3786",
+      "type": "PERSON",
+      "text": "Prakash Boricha",
+      "start": 16,
+      "end": 31,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3788",
+      "type": "ORG",
+      "text": "ICICI Securities Limited",
+      "start": 0,
+      "end": 24,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3789",
+      "type": "PHONE",
+      "text": "+91 22 6807 7100",
+      "start": 11,
+      "end": 27,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3789",
+      "type": "EMAIL",
+      "text": "ksh@icicisecurities.com",
+      "start": 35,
+      "end": 58,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3790",
+      "type": "EMAIL",
+      "text": "customercare@icicisecurities.com",
+      "start": 27,
+      "end": 59,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3791",
+      "type": "PERSON",
+      "text": "Kishan Rastogi",
+      "start": 16,
+      "end": 30,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3791",
+      "type": "PERSON",
+      "text": "Abhijit Diwan",
+      "start": 31,
+      "end": 44,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3798",
+      "type": "EMAIL",
+      "text": "ipo@trilegal.com",
+      "start": 7,
+      "end": 23,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3799",
+      "type": "PHONE",
+      "text": "+91 22 4079 1000",
+      "start": 11,
+      "end": 27,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3801",
+      "type": "ORG",
+      "text": "MUFG Intime India Private Limited",
+      "start": 0,
+      "end": 33,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3801",
+      "type": "ORG",
+      "text": "Formerly Link Intime India Private Limited",
+      "start": 35,
+      "end": 77,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3803",
+      "type": "EMAIL",
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "start": 8,
+      "end": 45,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3804",
+      "type": "EMAIL",
+      "text": "kshinternational.ipo@in.mpms.mufg.com",
+      "start": 27,
+      "end": 64,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3805",
+      "type": "PERSON",
+      "text": "Shanti Gopalkrishnan",
+      "start": 46,
+      "end": 66,
+      "source": "document-gazetteer",
+      "score": 0.9600000000000001,
+      "reason": "repeat of high-confidence document entity + context"
+    },
+    {
+      "record_id": "r3808",
+      "type": "ORG",
+      "text": "Offer Escrow Collection Bank",
+      "start": 15,
+      "end": 43,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3808",
+      "type": "ORG",
+      "text": "HDFC Bank Limited",
+      "start": 44,
+      "end": 61,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3809",
+      "type": "ORG",
+      "text": "HDFC Bank Limited",
+      "start": 0,
+      "end": 17,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3811",
+      "type": "PHONE",
+      "text": "+91 22 30752929",
+      "start": 11,
+      "end": 26,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3811",
+      "type": "PHONE",
+      "text": "+91 22 30752928",
+      "start": 28,
+      "end": 43,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3811",
+      "type": "PHONE",
+      "text": "+91 22 30752914",
+      "start": 48,
+      "end": 63,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3812",
+      "type": "EMAIL",
+      "text": "siddharth.jadhav@hdfcbank.com",
+      "start": 7,
+      "end": 36,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3812",
+      "type": "EMAIL",
+      "text": "sachin.gawade@hdfcbank.com",
+      "start": 38,
+      "end": 64,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3812",
+      "type": "EMAIL",
+      "text": "eric.bacha@hdfcbank.com",
+      "start": 65,
+      "end": 88,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3812",
+      "type": "EMAIL",
+      "text": "tushar.gavankar@hdfcbank.com",
+      "start": 90,
+      "end": 118,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3812",
+      "type": "EMAIL",
+      "text": "pravin.teli2@hdfcbank.com",
+      "start": 124,
+      "end": 149,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3813",
+      "type": "PERSON",
+      "text": "Eric Bacha",
+      "start": 16,
+      "end": 26,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3813",
+      "type": "PERSON",
+      "text": "Sachin Gawade",
+      "start": 28,
+      "end": 41,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3813",
+      "type": "PERSON",
+      "text": "Pravin Teli",
+      "start": 43,
+      "end": 54,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3813",
+      "type": "PERSON",
+      "text": "Siddharth Jadhav",
+      "start": 56,
+      "end": 72,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3813",
+      "type": "PERSON",
+      "text": "Tushar Gavankar",
+      "start": 74,
+      "end": 89,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3816",
+      "type": "ORG",
+      "text": "Public Offer Account Bank",
+      "start": 0,
+      "end": 25,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3817",
+      "type": "ORG",
+      "text": "ICICI Bank Limited",
+      "start": 0,
+      "end": 18,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3819",
+      "type": "PHONE",
+      "text": "022-68052182",
+      "start": 91,
+      "end": 103,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3819",
+      "type": "EMAIL",
+      "text": "Ipocmg@icicibank.com",
+      "start": 111,
+      "end": 131,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3819",
+      "type": "PERSON",
+      "text": "Varun Badai",
+      "start": 175,
+      "end": 186,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3822",
+      "type": "ORG",
+      "text": "HDFC Bank Limited",
+      "start": 0,
+      "end": 17,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3823",
+      "type": "ORG",
+      "text": "HDFC Bank Limited",
+      "start": 0,
+      "end": 17,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3825",
+      "type": "PHONE",
+      "text": "+91 22 30752929",
+      "start": 11,
+      "end": 26,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3825",
+      "type": "PHONE",
+      "text": "+91 22 30752928",
+      "start": 28,
+      "end": 43,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3825",
+      "type": "PHONE",
+      "text": "+91 22 30752914",
+      "start": 48,
+      "end": 63,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3826",
+      "type": "EMAIL",
+      "text": "siddharth.jadhav@hdfcbank.com",
+      "start": 7,
+      "end": 36,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3826",
+      "type": "EMAIL",
+      "text": "sachin.gawade@hdfcbank.com",
+      "start": 38,
+      "end": 64,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3826",
+      "type": "EMAIL",
+      "text": "eric.bacha@hdfcbank.com",
+      "start": 65,
+      "end": 88,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3826",
+      "type": "EMAIL",
+      "text": "tushar.gavankar@hdfcbank.com",
+      "start": 90,
+      "end": 118,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3826",
+      "type": "EMAIL",
+      "text": "pravin.teli2@hdfcbank.com",
+      "start": 124,
+      "end": 149,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3827",
+      "type": "PERSON",
+      "text": "Eric Bacha",
+      "start": 16,
+      "end": 26,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3827",
+      "type": "PERSON",
+      "text": "Sachin Gawade",
+      "start": 28,
+      "end": 41,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3827",
+      "type": "PERSON",
+      "text": "Pravin Teli",
+      "start": 43,
+      "end": 54,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3827",
+      "type": "PERSON",
+      "text": "Siddharth Jadhav",
+      "start": 56,
+      "end": 72,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3827",
+      "type": "PERSON",
+      "text": "Tushar Gavankar",
+      "start": 74,
+      "end": 89,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3831",
+      "type": "ORG",
+      "text": "ICICI Bank Limited",
+      "start": 0,
+      "end": 18,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3833",
+      "type": "PHONE",
+      "text": "022-68052182",
+      "start": 91,
+      "end": 103,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3833",
+      "type": "EMAIL",
+      "text": "Ipocmg@icicibank.com",
+      "start": 111,
+      "end": 131,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3833",
+      "type": "PERSON",
+      "text": "Varun Badai",
+      "start": 175,
+      "end": 186,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3836",
+      "type": "ORG",
+      "text": "HDFC Bank Limited",
+      "start": 0,
+      "end": 17,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3837",
+      "type": "ORG",
+      "text": "HDFC Bank Limited",
+      "start": 0,
+      "end": 17,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3839",
+      "type": "PHONE",
+      "text": "+91 22 30752929",
+      "start": 11,
+      "end": 26,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3839",
+      "type": "PHONE",
+      "text": "+91 22 30752928",
+      "start": 28,
+      "end": 43,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3839",
+      "type": "PHONE",
+      "text": "+91 22 30752914",
+      "start": 48,
+      "end": 63,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3840",
+      "type": "EMAIL",
+      "text": "siddharth.jadhav@hdfcbank.com",
+      "start": 7,
+      "end": 36,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3840",
+      "type": "EMAIL",
+      "text": "sachin.gawade@hdfcbank.com",
+      "start": 38,
+      "end": 64,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3840",
+      "type": "EMAIL",
+      "text": "eric.bacha@hdfcbank.com",
+      "start": 65,
+      "end": 88,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3840",
+      "type": "EMAIL",
+      "text": "tushar.gavankar@hdfcbank.com",
+      "start": 90,
+      "end": 118,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3840",
+      "type": "EMAIL",
+      "text": "pravin.teli2@hdfcbank.com",
+      "start": 124,
+      "end": 149,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3841",
+      "type": "PERSON",
+      "text": "Eric Bacha",
+      "start": 16,
+      "end": 26,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3841",
+      "type": "PERSON",
+      "text": "Sachin Gawade",
+      "start": 28,
+      "end": 41,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3841",
+      "type": "PERSON",
+      "text": "Pravin Teli",
+      "start": 43,
+      "end": 54,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3841",
+      "type": "PERSON",
+      "text": "Siddharth Jadhav",
+      "start": 56,
+      "end": 72,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3841",
+      "type": "PERSON",
+      "text": "Tushar Gavankar",
+      "start": 74,
+      "end": 89,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3868",
+      "type": "EMAIL",
+      "text": "parag.pansare@kirtanepandit.com",
+      "start": 8,
+      "end": 39,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3869",
+      "type": "PHONE",
+      "text": "91 (20) 6729 5100",
+      "start": 13,
+      "end": 30,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3881",
+      "type": "EMAIL",
+      "text": "parag.pansare@kirtanepandit.com",
+      "start": 8,
+      "end": 39,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3882",
+      "type": "PHONE",
+      "text": "91 20 6729 5100",
+      "start": 13,
+      "end": 28,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3888",
+      "type": "EMAIL",
+      "text": "hingnetare@gmail.com",
+      "start": 8,
+      "end": 28,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3897",
+      "type": "PHONE",
+      "text": "+91 20 6606 4494",
+      "start": 11,
+      "end": 27,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3898",
+      "type": "PERSON",
+      "text": "Hitesh Ramani",
+      "start": 16,
+      "end": 29,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3900",
+      "type": "EMAIL",
+      "text": "hitesh.ramani@citi.com",
+      "start": 7,
+      "end": 29,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3905",
+      "type": "PHONE",
+      "text": "+91 20 2640 3100",
+      "start": 11,
+      "end": 27,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3905",
+      "type": "EMAIL",
+      "text": "pro@eximbankindia.in",
+      "start": 95,
+      "end": 115,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3906",
+      "type": "ORG",
+      "text": "IndusInd Bank Limited",
+      "start": 0,
+      "end": 21,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3909",
+      "type": "PHONE",
+      "text": "+91-20-26234000",
+      "start": 11,
+      "end": 26,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3909",
+      "type": "EMAIL",
+      "text": "sharmila.joshi@indusind.com",
+      "start": 92,
+      "end": 119,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3910",
+      "type": "ORG",
+      "text": "ICICI Bank Limited",
+      "start": 0,
+      "end": 18,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3913",
+      "type": "PHONE",
+      "text": "91 8879770456",
+      "start": 13,
+      "end": 26,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3913",
+      "type": "EMAIL",
+      "text": "cherag.gyara@icicibank.com",
+      "start": 90,
+      "end": 116,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3914",
+      "type": "ORG",
+      "text": "HDFC Bank Limited",
+      "start": 0,
+      "end": 17,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3918",
+      "type": "PHONE",
+      "text": "+91 20 6769 4648",
+      "start": 11,
+      "end": 27,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3919",
+      "type": "EMAIL",
+      "text": "manisha.shukla@hdfcbank.com",
+      "start": 7,
+      "end": 34,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3924",
+      "type": "PHONE",
+      "text": "+91 20 2561 8211",
+      "start": 11,
+      "end": 27,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3925",
+      "type": "EMAIL",
+      "text": "rm6.ifbpune@sbi.co.in",
+      "start": 7,
+      "end": 28,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3928",
+      "type": "PERSON",
+      "text": "Ashish Mathew Pulloor",
+      "start": 16,
+      "end": 37,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3930",
+      "type": "EMAIL",
+      "text": "ashishmp@federalbank.co.in",
+      "start": 7,
+      "end": 33,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3931",
+      "type": "ORG",
+      "text": "Bajaj Finance Limited",
+      "start": 0,
+      "end": 21,
+      "source": "context-org-suffix",
+      "score": 0.92,
+      "reason": "legal organization suffix"
+    },
+    {
+      "record_id": "r3934",
+      "type": "PHONE",
+      "text": "+91 20 7157 6403",
+      "start": 11,
+      "end": 27,
+      "source": "regex+digit-count",
+      "score": 0.97,
+      "reason": ""
+    },
+    {
+      "record_id": "r3934",
+      "type": "EMAIL",
+      "text": "anand.soni@bajajfinserv.in",
+      "start": 92,
+      "end": 118,
+      "source": "regex",
+      "score": 0.99,
+      "reason": ""
+    },
+    {
+      "record_id": "r3940",
+      "type": "PERSON",
+      "text": "CARE Ratings Limited",
+      "start": 137,
+      "end": 157,
+      "source": "context-label",
+      "score": 1.0,
+      "reason": "explicit person field + context"
+    },
+    {
+      "record_id": "r3956",
+      "type": "PERSON",
+      "text": "UPI ID",
+      "start": 657,
+      "end": 663,
+      "source": "document-gazetteer",
+      "score": 0.91,
+      "reason": "repeat of high-confidence document entity"
+    }
+  ]
+}

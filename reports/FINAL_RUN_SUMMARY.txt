@@ -1,0 +1,36 @@
+UPDATED RUN SUMMARY
+
+Regression tests: 3 passed
+Adversarial benchmark: 15 redactions, 0 FP, 0 FN
+Macro precision: 1.0000
+Macro recall: 1.0000
+Macro F1: 1.0000
+Boundary F1: 0.9967829457
+PII Protection Index: 99.90348837 / 100
+Leakage rate: 0.00%
+
+Red Herring Prospectus smoke test:
+ORG=190
+PERSON=144
+EMAIL=52
+PHONE=32
+ADDRESS=4
+TOTAL=422
+
+Reported false-positive terms checked for exact-match redaction decisions:
+Offer
+Risks
+E-MAIL AND TELEPHONE
+Telephone
+Equity Shares
+Promoter Selling Shareholders
+Split of Equity Shares and Bonus Issue
+Systems
+Risk
+General Risks
+
+All checked terms: 0 exact-match redaction decisions.
+
+Note: the local environment did not have en_core_web_sm and could not download it due to
+restricted outbound network access. The submitted code still uses spaCy when the model is
+installed, and policy regression tests exercise the spaCy-proposal veto behavior.

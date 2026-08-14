@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>PII Redaction Tool</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style') }}"
+    >
+</head>
+
+<body>
+
+<main class="container">
+
+    <section class="hero">
+        <div class="badge">DOCUMENT PRIVACY</div>
+
+        <h1>PII Redaction Tool</h1>
+
+        <p>
+            Upload a DOCX document and generate a privacy-safe
+            redacted version.
+        </p>
+    </section>
+
+
+    <section class="card">
+
+        <form
+            action="/redact"
+            method="POST"
+            enctype="multipart/form-data"
+        >
+
+            <label class="upload-box">
+
+                <span class="upload-title">
+                    Choose a DOCX document
+                </span>
+
+                <span class="upload-subtitle">
+                    Maximum file size: 4 MB
+                </span>
+
+                <input
+                    type="file"
+                    name="file"
+                    accept=".docx"
+                    required
+                >
+
+            </label>
+
+
+            <button type="submit">
+                Redact Document
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <footer>
+        Hybrid PII detection · spaCy + rules + contextual policies
+    </footer>
+
+</main>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+Rashi Patil: rashi.patil@gmail.com
+Phone: +91 9876543210
+Date of Birth: 14/06/2002
+Company: Acme Technologies Pvt Ltd
+Address: 21 MG Road, Bengaluru, Karnataka 560001
+IP: 192.168.1.10
